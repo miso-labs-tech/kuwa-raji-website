@@ -1,0 +1,12 @@
+{
+  "description": "文字起こしの整形で使う用語集。誤認識されやすい固有名詞を正しい表記で書く。",
+  "speakers": [
+    { "name": "kuniwak", "note": "ホスト。「国明さん」「国上さん」「国分さん」「国脇さん」などと誤認識されやすい" },
+    { "name": "へんてこ", "note": "ホスト（henteko）" }
+  ],
+  "terms": [
+    "くわラジ", "Lint", "Vim", "vim-jp", "Claude Code", "Codex", "Gemini", "LLM", "JetBrains", "Xcode",
+    "Isabelle", "Lean", "SMT", "SAT", "形式手法", "定理証明支援系", "契約による設計", "Property-Based Testing",
+    "Mutation Testing", "メタモルフィックテスト", "ファジング", "E2Eテスト", "MVVM", "クリーンアーキテクチャ", "SSoT"
+  ]
+}

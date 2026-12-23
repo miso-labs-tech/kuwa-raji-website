@@ -1,0 +1,14 @@
+{
+  "guid": "7301c516-87c1-45b8-af50-bf7a638a5a4f",
+  "number": 29,
+  "title": "#29 証明は\"探索ゲーム\"だ——Lean・Isabelleで学ぶ形式手法の証明の仕組み",
+  "description": "<p>形式手法とは、結局なにをしているのか？形式手法シリーズ3回目の今回は、Lean・Isabelle などの定理証明支援ツールを使い、契約による設計の考え方でプログラムを数学的に証明する方法を kuniwak に聞きました。「証明ってどういう仕組み？」という問いを、定理・公理・補題の構造からゆるく深掘りします。</p><p><br></p><p>前回のプロパティベースドテスティングから一歩進んで、今回はいよいよ本丸です。証明エディタで&quot;グリーン&quot;を広げていく試行錯誤、CIでの検証、型クラスと証明課題、数学的帰納法が入ると自動証明が急に難しくなる理由などを話しています。へんてこ は「それってライブラリの依存関係と同じでは？」「完全にゲームですね」と噛み砕いていきます。後半は、プログラミング言語意味論や Featherweight Java を手がかりに、ソフトウェア開発・設計へ形式手法をどう適用するかを考えます。形式検証が広まらない一番の理由にも踏み込みます。</p><p><br></p><p>▼チャプター</p><p>00:00 オープニング</p><p>00:16 定理証明支援ツール（Lean・Isabelle）の概要</p><p>03:16 CIでの検証とエディタでの試行錯誤</p><p>07:28 証明の仕組みと定理・公理の構造</p><p>22:17 数学的帰納法と自動証明の難しさ</p><p>37:40 ソフトウェア開発・設計への形式手法の適用</p><p>55:44 エンディング</p><p><br></p><p>▼この回で話していること</p><p>・定理証明支援ツールとは？Lean と Isabelle の違いと使い心地</p><p>・証明をCIでチェックする使い方とエディタでの試行錯誤</p><p>・定理・公理・補題の関係と「証明木」という考え方</p><p>・ゲーデルの不完全性定理はなにを示したのか</p><p>・数学的帰納法で自動証明が難しくなる理由と Isabelle の Sledgehammer</p><p>・契約による設計の事前条件・事後条件と定理の関係</p><p>・プログラミング言語意味論とは？Featherweight Java の狙い</p><p>・形式手法で結合バグを仕様段階で見つけられる？E2Eテストとの関係</p><p><br></p><p>▼こんな人におすすめ</p><p>・形式手法に興味はあるけど、難しい用語で挫折しそうな人</p><p>・Lean や Isabelle を触ってみたいソフトウェアエンジニア</p><p>・テストだけでなく「証明」で品質を担保する考え方を知りたい人</p><p><br></p><p>▼関連リンク</p><p>- くわラジ 公式サイト: https://kuwa-raji.henteko07.com/</p><p>- くわラジ Spotify: https://open.spotify.com/show/6uUjalUT94ugSgtLI5WF6a</p><p>- くわラジ Apple Podcasts: https://podcasts.apple.com/jp/podcast/id1894147982</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアの kuniwak に一般エンジニアの へんてこ が「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。感想は X でハッシュタグ #くわラジ をつけてつぶやいてください。</p><p><br></p><p>#くわラジ #形式手法 #定理証明 #Lean #Isabelle #数学的帰納法 #契約による設計</p><p><br></p><p>- くわラジ 公式サイト: https://kuwa-raji.henteko07.com/</p><p>- くわラジ Spotify: https://open.spotify.com/show/6uUjalUT94ugSgtLI5WF6a</p><p>- くわラジ Apple Podcasts: https://podcasts.apple.com/jp/podcast/id1894147982</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/m19Oz8S3kro</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-11-19T15:00:00.000Z",
+  "duration": "00:56:36",
+  "durationSec": 3396,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/129751656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437144891-44100-2-a07639e1dd1d8.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/29-LeanIsabelle-e3sm758",
+    "apple": "https://podcasts.apple.com/us/podcast/29-%E8%A8%BC%E6%98%8E%E3%81%AF-%E6%8E%A2%E7%B4%A2%E3%82%B2%E3%83%BC%E3%83%A0-%E3%81%A0-lean-isabelle%E3%81%A7%E5%AD%A6%E3%81%B6%E5%BD%A2%E5%BC%8F%E6%89%8B%E6%B3%95%E3%81%AE%E8%A8%BC%E6%98%8E%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF/id1894147982?i=1000802950095"
+  }
+}

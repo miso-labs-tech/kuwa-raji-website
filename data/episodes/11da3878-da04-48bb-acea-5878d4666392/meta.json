@@ -1,0 +1,14 @@
+{
+  "guid": "11da3878-da04-48bb-acea-5878d4666392",
+  "number": 3,
+  "title": "#3 バグを\"一番早く\"見つけるためのテスト戦略",
+  "description": "<p>「テストってどこまでやれば安心できるんでしょう？」というへんてこの素朴な疑問から、kuniwakが語るのは\"多層防御\"の発想。</p><p><br /></p><p>Lint・単体・結合・E2E、それぞれの層には「ここで見つけるべきバグ」がある。本来Lintで弾けるはずのバグを単体テストで頑張って見つけようとすると、なぜ損するのか。</p><p><br /></p><p>ODC分析というバグの振り返り手法から、E2Eテストファースト、AI時代のゴールデンテストまで、ゆるくディープに掘り下げます。テスト戦略に悩むエンジニアの方は必聴です。</p>",
+  "pubDate": "2026-04-30T15:00:00.000Z",
+  "duration": "00:36:13",
+  "durationSec": 2173,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/119162490/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-28%2Fda069f23-ffa6-c18b-5944-dae40200eb06.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/3-e3ij25q",
+    "apple": "https://podcasts.apple.com/us/podcast/3-%E3%83%90%E3%82%B0%E3%82%92-%E4%B8%80%E7%95%AA%E6%97%A9%E3%81%8F-%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E6%88%A6%E7%95%A5/id1894147982?i=1000764804929"
+  }
+}

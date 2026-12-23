@@ -1,0 +1,14 @@
+{
+  "guid": "a8bcbf6e-04ba-4af7-b6a8-205ec66169af",
+  "number": 5,
+  "title": "#5 「フォーム空でボタン押した時どうなる？」は仕様書の問題",
+  "description": "<p>プロダクト開発でPdMに「これどうなるんですか？」って聞いたら答えが返ってこなくて、適当に実装したら「違う」と言われた経験ってありませんか？</p><p><br></p><p>へんてこの素朴なあるある相談から、kuniwakが「実はそれ、コミュニケーションじゃなくて仕様書の問題」と切り込みます。</p><p><br></p><p>そもそも仕様書って何のためにある？よい仕様の正体って？</p><p><br></p><p>正解と不正解の境界を引くものとしての仕様、そして「ほぼ疑似コード」になる理由を、ゆるくディープに解きほぐします。仕様書まわりにモヤモヤがある人にぜひ。</p>",
+  "pubDate": "2026-05-14T15:00:00.000Z",
+  "duration": "00:44:25",
+  "durationSec": 2665,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/119917824/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-13%2F424055807-44100-2-31d068aaefc4a.m4a",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/5-e3ja3q0",
+    "apple": "https://podcasts.apple.com/us/podcast/5-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E7%A9%BA%E3%81%A7%E3%83%9C%E3%82%BF%E3%83%B3%E6%8A%BC%E3%81%97%E3%81%9F%E6%99%82%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B-%E3%81%AF%E4%BB%95%E6%A7%98%E6%9B%B8%E3%81%AE%E5%95%8F%E9%A1%8C/id1894147982?i=1000767773361"
+  }
+}

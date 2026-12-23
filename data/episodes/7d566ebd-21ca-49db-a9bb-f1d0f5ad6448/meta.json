@@ -1,0 +1,14 @@
+{
+  "guid": "7d566ebd-21ca-49db-a9bb-f1d0f5ad6448",
+  "number": 11,
+  "title": "#11 ループエンジニアリングは「マイニング」だ——AIがつくる格差の話",
+  "description": "<p>最近流行りのループエンジニアリング。</p><p>狭い入力から広い実装が乱数で生まれるその仕組みを突き詰めると、なぜか「ビットコインの採掘」にそっくりだった——。</p><p>試行回数が多い者、つまり資本を持つ者が勝続ける世界はちょっと面白くない。じゃあAI税で再分配できるのか？へんてこの素朴な疑問にkuniwakが応えながら、面白い未来と面白くない未来の分かれ道を探ります。</p><p><br></p><p>AIで仕事や社会がどう変わるか、モモヤしている人にこそ聞いてほしい回。</p><p><br></p><p>Claude Fable 5に作ってもらった日本語プログラミング入門教材「言語の庭」が凄い - https://zenn.dev/nextbeat/articles/2026-06-cs-edu-site-fable5</p>",
+  "pubDate": "2026-06-25T15:00:00.000Z",
+  "duration": "00:30:46",
+  "durationSec": 1846,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/121973837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-25%2F30db574f-7c9e-07ce-d05c-4c2d0809c2f3.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/11-AI-e3l8rkd",
+    "apple": "https://podcasts.apple.com/us/podcast/11-%E3%83%AB%E3%83%BC%E3%83%97%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%AF-%E3%83%9E%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0-%E3%81%A0-ai%E3%81%8C%E3%81%A4%E3%81%8F%E3%82%8B%E6%A0%BC%E5%B7%AE%E3%81%AE%E8%A9%B1/id1894147982?i=1000774203531"
+  }
+}

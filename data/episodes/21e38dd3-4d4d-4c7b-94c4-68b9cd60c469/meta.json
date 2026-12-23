@@ -1,0 +1,14 @@
+{
+  "guid": "21e38dd3-4d4d-4c7b-94c4-68b9cd60c469",
+  "number": 2,
+  "title": "#2 モックが辛いのは「コードの悲鳴」だった",
+  "description": "<p>単体テストでモックをどこまで書けばいいのか、毎回迷いませんか？ </p><p><br></p><p>へんてこの素朴な悩みに、kuniwakが投げかけたのは「モックが多いのは設計のスメル（臭い）」という一言。</p><p>間接入出力、サイクロマティック複雑度、オープン・クローズド原則、技術的負債――テストの話から始まって、いつの間にかエンジニアのビジネス感覚にまで話が広がっていく回。</p><p><br></p><p>設計に悩むすべてのエンジニアにおすすめです。</p><p><br></p><p>レガシーコード改善ガイド - https://amzn.to/3OzCmwI</p>",
+  "pubDate": "2026-04-23T15:00:00.000Z",
+  "duration": "00:35:09",
+  "durationSec": 2109,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/118844812/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-22%2Fa1dbe6de-226f-de68-d706-612f8f2cf35d.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/2-e3i9buc",
+    "apple": "https://podcasts.apple.com/us/podcast/2-%E3%83%A2%E3%83%83%E3%82%AF%E3%81%8C%E8%BE%9B%E3%81%84%E3%81%AE%E3%81%AF-%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E6%82%B2%E9%B3%B4-%E3%81%A0%E3%81%A3%E3%81%9F/id1894147982?i=1000763269410"
+  }
+}

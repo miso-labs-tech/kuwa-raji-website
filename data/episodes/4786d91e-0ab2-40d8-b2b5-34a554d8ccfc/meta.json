@@ -1,0 +1,14 @@
+{
+  "guid": "4786d91e-0ab2-40d8-b2b5-34a554d8ccfc",
+  "number": 16,
+  "title": "#16 巨大な仕様書を\"読ませたら\"負けーーSSoTから生成する「読む人専用ビュー」",
+  "description": "<p>巨大な仕様書を全員に「読ませる」運用は、もう負けかもしれません。今回のテーマはSSoT（Single Source of Truth＝信頼できる唯一の情報源）。信頼できる唯一の仕様書を一つだけ管理し、そこからCS担当者向け・パートナー企業向けなど、読む人ごとに最適化された「専用ビュー」を自動生成するという仕様書運用の考え方を深掘りします。</p><p><br></p><p>スーパーエンジニアのkuniwakが、巨大なシーケンス図・状態遷移図から必要な部分だけを畳んで見せる仕組みや、GitHub Actionsで日本語の仕様書から英語版を自動翻訳するパイプラインなど、実際の現場で運用している実例を紹介。</p><p><br></p><p>「ドキュメントが腐る」あるあるを、コミットごとの自動生成と生成AIでどう解決するのかが具体的にわかります。後半は仕様記述の理論的バックグラウンドへ。</p><p>契約による設計（Design by Contract）の事前条件・事後条件、「アサートを書けばいいんでしょ」というよくある誤解、ホーア論理からBDDまで、へんてこの質問でゆるく噛み砕いていきます。</p><p><br></p><p>▼この回で話していること</p><p>・SSoT（信頼できる唯一の情報源）とは？仕様書運用への応用</p><p>・巨大なシーケンス図・状態遷移図から「読む人専用ビュー」を自動生成する仕組み</p><p>・ドキュメントが腐る問題を防ぐ、コミットごとの自動生成と自動英訳パイプライン</p><p>・C4モデルのコンテキスト図とシーケンス図の整合性をツールで検証する実例</p><p>・仕様記述の専門家「マニピュレーター」という役割と、AI・スキル化による代替</p><p>・契約による設計（Design by Contract / DbC）とは？事前条件・事後条件とアサートの正しい理解</p><p>・RESTful APIの404は事前条件違反ではない？契約による設計でAPI仕様を読み解く</p><p>・巨大ドキュメントをLLMにそのまま読ませる vs 読む人ごとにビューを分ける</p><p><br></p><p>▼こんな人におすすめ</p><p>・仕様書や社内ドキュメントが「腐る」問題に悩んでいるエンジニア・PM</p><p>・契約による設計（DbC）を名前だけ知っていて、正しい理解を手に入れたい人</p><p>・生成AI時代の仕様書・ドキュメント運用の実践例を知りたい人</p><p><br></p><p>▼関連リンク</p><p>・信頼できる唯一の情報源（Wikipedia）: https://ja.wikipedia.org/wiki/信頼できる唯一の情報源</p><p>・C4 model: https://c4model.com/</p><p>・PlantUML: https://plantuml.com/ja/</p><p>・契約プログラミング（Wikipedia）: https://ja.wikipedia.org/wiki/契約プログラミング</p><p>・ホーア論理（Wikipedia）: https://ja.wikipedia.org/wiki/ホーア論理</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアのkuniwakに一般エンジニアのへんてこが「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/pLIjwXXqGW4</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-08-06T15:00:00.000Z",
+  "duration": "00:41:27",
+  "durationSec": 2487,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/123846357/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F429324165-44100-2-a89aa1c062c3b.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/16-SSoT-e3n208l",
+    "apple": "https://podcasts.apple.com/us/podcast/16-%E5%B7%A8%E5%A4%A7%E3%81%AA%E4%BB%95%E6%A7%98%E6%9B%B8%E3%82%92-%E8%AA%AD%E3%81%BE%E3%81%9B%E3%81%9F%E3%82%89-%E8%B2%A0%E3%81%91%E3%83%BC%E3%83%BCssot%E3%81%8B%E3%82%89%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B-%E8%AA%AD%E3%82%80%E4%BA%BA%E5%B0%82%E7%94%A8%E3%83%93%E3%83%A5%E3%83%BC/id1894147982?i=1000780268366"
+  }
+}

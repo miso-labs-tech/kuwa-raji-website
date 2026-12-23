@@ -1,0 +1,14 @@
+{
+  "guid": "992ed2b0-1cc5-44b5-a8c3-a81bb3a32c6b",
+  "number": 19,
+  "title": "#19 printfデバッグしたら\"負け\"——デバッグは設計で決まる",
+  "description": "<p>printfデバッグやステップ実行に頼るデバッグは「負け」——その心は、デバッグのしやすさ（デバッガビリティ）はデバッグ手法ではなく設計で決まるから。今回はスーパーエンジニアのkuniwakに、一般エンジニアのへんてこが「熟練者と初学者で差が出るデバッグのやり方」を聞きました。</p><p><br></p><p>printfを仕込んで消すその場しのぎの確認ではなく、まず再現テストを書く。バグが出るのはアルゴリズムとドメイン知識が混ざった「もやっとした場所」だから、ソート関数と大小比較のように分離してプロパティベーステストで固める。</p><p><br></p><p>iOSアプリなど状態を持つクライアントサイドでは、状態遷移をログに残す設計にしておけばAppleの審査で指摘された課金バグも一瞬で特定できる——という実話も登場します。</p><p><br></p><p>さらにRedux/TCAのシングルデータストアが本当にテストしやすいのかへの異論、「仮説を立てる」より「切り分け」で二分探索的に原因を追い詰める考え方まで、デバッグ観がひっくり返る回です。</p><p><br></p><p>▼この回で話していること</p><p>・printfデバッグ・ステップ実行が「負け」な理由と、ログ出力（debug/traceレベル）との違い</p><p>・デバッグの代わりに再現テストを書くという考え方</p><p>・バグはテスト不足のサイン——デバッガビリティの高い設計とは</p><p>・アルゴリズムとドメイン知識の分離（ソート関数と比較関数の例）とプロパティベーステスト</p><p>・ステップ実行が正当化される例外：パフォーマンス優先のホットスポット</p><p>・クライアントサイド（iOS）のデバッグ：状態機械（ステートマシン）と状態遷移ログ</p><p>・Flux/Redux/TCAのシングルデータストアはテストしやすいのか？——インターフェース分離原則から考える</p><p>・「仮説を立てる」より「切り分け」——二分探索で原因を特定するデバッグ手順</p><p><br></p><p>▼こんな人におすすめ</p><p>・printfデバッグから抜け出したい、デバッグのやり方を体系的に知りたいエンジニア</p><p>・テストが書きにくいコードに悩んでいて、テストしやすい設計を学びたい人</p><p>・Redux/TCAなどの状態管理アーキテクチャの採用を検討している人</p><p><br></p><p>▼関連リンク</p><p>・Redux 公式サイト: https://redux.js.org/</p><p>・The Composable Architecture (TCA): https://github.com/pointfreeco/swift-composable-architecture</p><p>・StoreKit（Apple Developer Documentation）: https://developer.apple.com/documentation/storekit</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアのkuniwakに一般エンジニアのへんてこが「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。感想はハッシュタグ #くわラジ でお寄せください。</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/D4bOru9qBEY</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-08-27T15:00:00.000Z",
+  "duration": "00:41:18",
+  "durationSec": 2478,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/124755211/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-26%2F430569148-44100-2-fc7194ce6fab1.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/19-printf-e3ntnqb",
+    "apple": "https://podcasts.apple.com/us/podcast/19-printf%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%97%E3%81%9F%E3%82%89-%E8%B2%A0%E3%81%91-%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%AF%E8%A8%AD%E8%A8%88%E3%81%A7%E6%B1%BA%E3%81%BE%E3%82%8B/id1894147982?i=1000786304340"
+  }
+}

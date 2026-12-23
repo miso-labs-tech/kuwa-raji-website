@@ -1,0 +1,14 @@
+{
+  "guid": "3afe3605-beb0-40c8-95d4-272ba510b278",
+  "number": 12,
+  "title": "#12 フレームワークは\"補助輪\"、加速装置じゃない",
+  "description": "<p>バニラなら一瞬でできるのに、フレームワークに載せた途端に難しくなる——そんな経験、ありませんか？</p><p><br></p><p>今回はkuniwakの「フレームワークは補助輪であって加速装置じゃない」という一言を軸に、規格を決める側と決められる側、アップデート追従や依存の増加がなぜビジネスの速度を削るのかを深掘りしていきます。</p><p><br></p><p>TypeScriptだけは別格な理由や、C言語・Rust・Goの立ち位置まで脱線しつつ、最後の「エンジンはお前自身なんだ」という締めがじんわり効いてくる回です。</p>",
+  "pubDate": "2026-07-02T15:00:00.000Z",
+  "duration": "00:38:15",
+  "durationSec": 2295,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/122282420/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-2%2F427218028-44100-2-1352b9a0327cd.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/12-e3li8vk",
+    "apple": "https://podcasts.apple.com/us/podcast/12-%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AF-%E8%A3%9C%E5%8A%A9%E8%BC%AA-%E5%8A%A0%E9%80%9F%E8%A3%85%E7%BD%AE%E3%81%98%E3%82%83%E3%81%AA%E3%81%84/id1894147982?i=1000775191678"
+  }
+}

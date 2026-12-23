@@ -1,0 +1,104 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../layouts/Base.astro";
+import Icon from "../../components/Icon.astro";
+import EpisodeMetaLine from "../../components/EpisodeMetaLine.astro";
+import EpisodePlayer from "../../components/EpisodePlayer.astro";
+import PlatformButtons from "../../components/PlatformButtons.astro";
+import TranscriptView from "../../components/Transcript.astro";
+import config from "../../../site.config.json";
+import type { EpisodeMeta } from "../../lib/types.ts";
+import { loadEpisodes, loadShow, loadTranscript } from "../../lib/data.ts";
+import { extractYouTubeId, formatEpisodeBody, parseEpisodeTitle, plainText, truncate } from "../../lib/format.ts";
+
+export const getStaticPaths = (() => {
+  const episodes = loadEpisodes(); // 新しい順
+  return episodes.map((ep, i) => ({
+    params: { guid: ep.guid },
+    props: { ep, newer: episodes[i - 1] ?? null, older: episodes[i + 1] ?? null },
+  }));
+}) satisfies GetStaticPaths;
+
+const { ep, newer, older } = Astro.props as { ep: EpisodeMeta; newer: EpisodeMeta | null; older: EpisodeMeta | null };
+const show = loadShow();
+const transcript = loadTranscript(ep.guid);
+const youtubeId = extractYouTubeId(ep.description);
+const youtubeOffset = (config.youtubeOffsets as Record<string, number>)[ep.guid] ?? 0;
+const bodyHtml = formatEpisodeBody(ep.description);
+const title = parseEpisodeTitle(ep.title);
+const description = truncate(plainText(ep.description), 200);
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  name: ep.title,
+  description,
+  datePublished: ep.pubDate,
+  url: new URL(`/episode/${ep.guid}`, config.site.url).toString(),
+  ...(ep.number != null ? { episodeNumber: ep.number } : {}),
+  ...(ep.durationSec ? { timeRequired: `PT${ep.durationSec}S` } : {}),
+  associatedMedia: { "@type": "MediaObject", contentUrl: ep.audioUrl },
+  partOfSeries: { "@type": "PodcastSeries", name: config.site.name, url: config.site.url },
+};
+---
+<Base title={`${ep.title} | ${config.site.name}`} description={description} ogImage={show.imageUrl} ogType="article" jsonLd={jsonLd}>
+  <div class="fade-in-up flex flex-col gap-8">
+    <a href="/" class="inline-flex items-center gap-2 text-text-secondary hover:text-text-primary text-sm transition-colors">
+      <Icon name="back" class="w-4 h-4" />
+      エピソード一覧に戻る
+    </a>
+
+    <!-- ① 見出し -->
+    <header class="flex flex-col gap-3">
+      {title.number != null && <p class="font-mono text-sm text-accent-dim tracking-wider">#{title.number}</p>}
+      <h1 class="text-2xl sm:text-3xl font-bold leading-snug text-text-primary">{title.main}</h1>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <EpisodeMetaLine pubDate={ep.pubDate} duration={ep.duration} />
+        {title.guest && <span class="text-xs font-mono text-text-tertiary">ゲスト: <span class="text-text-secondary">{title.guest}</span></span>}
+      </div>
+    </header>
+
+    <!-- ② 聴く（YouTube がある回は動画） -->
+    <section class="episode-card rounded-xl p-5 sm:p-6" aria-label="エピソードを聴く">
+      <EpisodePlayer audioUrl={ep.audioUrl} title={ep.title} youtubeId={youtubeId} youtubeOffset={youtubeOffset}>
+        <div class="flex flex-wrap gap-2">
+          <PlatformButtons apple={ep.links.apple} spotify={ep.links.spotify} />
+        </div>
+      </EpisodePlayer>
+    </section>
+
+    <!-- ③ 概要 -->
+    {bodyHtml && (
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading" class="section-heading">概要</h2>
+        <div class="rich-text text-sm sm:text-base text-text-secondary leading-relaxed break-words" set:html={bodyHtml} />
+      </section>
+    )}
+
+    <!-- ④ 文字起こし -->
+    {transcript && (
+      <section aria-labelledby="transcript-heading" class="episode-card episode-card-static rounded-xl p-5 sm:p-6">
+        <h2 id="transcript-heading" class="section-heading">文字起こし</h2>
+        <TranscriptView guid={ep.guid} transcript={transcript} />
+      </section>
+    )}
+
+    <!-- ⑤ 前後の回 -->
+    <footer>
+      <nav class="grid sm:grid-cols-2 gap-3" aria-label="前後のエピソード">
+        {older ? (
+          <a href={`/episode/${older.guid}`} class="episode-card rounded-xl p-4 flex flex-col gap-1">
+            <span class="text-xs text-text-tertiary">← 前の回</span>
+            <span class="text-sm font-semibold text-text-primary">{older.title}</span>
+          </a>
+        ) : <span />}
+        {newer && (
+          <a href={`/episode/${newer.guid}`} class="episode-card rounded-xl p-4 flex flex-col gap-1 sm:text-right">
+            <span class="text-xs text-text-tertiary">次の回 →</span>
+            <span class="text-sm font-semibold text-text-primary">{newer.title}</span>
+          </a>
+        )}
+      </nav>
+    </footer>
+  </div>
+</Base>

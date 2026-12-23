@@ -1,0 +1,50 @@
+{
+  "site": {
+    "lang": "ja",
+    "name": "くわラジ",
+    "tagline": "Podcast",
+    "description": "スーパーエンジニアであるkuniwakに一般エンジニアであるへんてこが技術的な質問をしながら深掘り噛み砕いていく、ゆるくてディープな技術雑談番組です。",
+    "url": "https://kuwa-raji.henteko07.com",
+    "ogImage": "https://kuwa-raji.henteko07.com/ogp.png",
+    "favicon": "/favicon.png",
+    "favicon32": "/favicon-32.png"
+  },
+  "feed": {
+    "rss": "https://anchor.fm/s/111930f64/podcast/rss",
+    "appleId": "1894147982"
+  },
+  "repository": "https://github.com/miso-labs-tech/kuwa-raji-website",
+  "platforms": {
+    "apple": {
+      "enabled": true,
+      "label": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/podcast/id1894147982"
+    },
+    "spotify": {
+      "enabled": true,
+      "label": "Spotify",
+      "url": "https://open.spotify.com/show/6uUjalUT94ugSgtLI5WF6a"
+    },
+    "rss": {
+      "enabled": true,
+      "label": "RSS",
+      "url": "https://anchor.fm/s/111930f64/podcast/rss"
+    }
+  },
+  "social": [
+    {
+      "label": "X",
+      "url": "https://x.com/kuwa_raji",
+      "icon": "x"
+    }
+  ],
+  "letter": {
+    "enabled": true,
+    "label": "お便り",
+    "url": "https://forms.gle/8PLSLVTdXv4moJYu5"
+  },
+  "youtubeOffsets": {
+    "7dc53a58-b7ab-4736-943d-9da4c49b5a99": 26.8,
+    "bfc95067-21c3-4464-b402-b96b53a269bd": 32.3
+  }
+}

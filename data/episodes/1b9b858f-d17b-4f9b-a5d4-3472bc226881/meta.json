@@ -1,0 +1,14 @@
+{
+  "guid": "1b9b858f-d17b-4f9b-a5d4-3472bc226881",
+  "number": 17,
+  "title": "#17 AI時代にまさかのVim回帰—-CLI/TUIの時代へ",
+  "description": "<p>AIコーディングエージェント全盛のいま、なぜあえてVimに戻るのか？Claude Codeを使い込んだ先に待っていたのは、まさかのVim回帰とCLI/TUI時代の到来でした。スーパーエンジニアkuniwakの約15年にわたる開発環境の変遷を一気にたどります。</p><p><br></p><p>Perlの会社で素朴にVimを使っていた新人時代、クラッシュ多発のXcodeからJetBrains AppCodeに逃げ込んだiOS開発時代、「どの言語でもIDEがある」JetBrains教の時代。</p><p><br></p><p>そして定理証明支援系Isabelleで数学の証明に朝活で挑んだ日々を経て、Claude Code・Codex・Geminiを使い比べるAI時代へ。</p><p><br></p><p>へんてこの「もっと詳しく教えてください」に答えながら、「1+1=2はどう証明するのか」から「AI時代にエンジニアはどう生き残るか」まで、ゆるく深く語ります。</p><p><br></p><p>▼この回で話していること</p><p>・Vim→Xcode→JetBrains（AppCode/Rider/CLion）—エンジニア15年の開発環境遍歴</p><p>・定理証明支援系とは？Isabelleで「1+1=2」を証明する仕組み（ペアノの公理）</p><p>・SledgehammerとSMT/SATソルバー、定理証明ライブラリのセキュリティリスク</p><p>・Claude Code vs Codex vs Gemini—AIコーディングエージェントの使い分けと乗り換えの理由</p><p>・AIの日本語を自然にするjapanese-tech-writingスキル×Geminiという最強の組み合わせ</p><p>・「モデルよりワークフロー」説—サブエージェントによるコードレビューとフォーカスのさせ方</p><p>・Claude CodeのCtrl+GでVimが開く—Vim回帰とプラグイン断捨離、それでも手放せないvim-surround</p><p>・全部70点のAIに人間は「偏愛」で勝つ—AI時代のエンジニア生存戦略とエネルギー効率の話</p><p><br></p><p>▼こんな人におすすめ</p><p>・Claude Code・Codex・GeminiなどAIコーディングエージェントの使い分けに悩むエンジニア</p><p>・Vim・Neovim・ターミナル環境が好きな人、エディタ遍歴に一家言ある人</p><p>・AI時代のエンジニアのキャリア・生存戦略を考えたい人</p><p><br></p><p>▼関連リンク</p><p>・Vim: https://www.vim.org/</p><p>・vim-surround: https://github.com/tpope/vim-surround</p><p>・Claude Code: https://claude.com/claude-code</p><p>・Isabelle: https://isabelle.in.tum.de/</p><p>・Lean: https://lean-lang.org/</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアのkuniwakに一般エンジニアのへんてこが「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。感想はハッシュタグ #くわラジ でお寄せください。</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/h6I-_B9dpa4</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-08-13T15:00:00.000Z",
+  "duration": "00:48:15",
+  "durationSec": 2895,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/124163465/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-13%2F429762081-44100-2-662c6ec5fce4b.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/17-AIVim-CLITUI-e3nblu9",
+    "apple": "https://podcasts.apple.com/us/podcast/17-ai%E6%99%82%E4%BB%A3%E3%81%AB%E3%81%BE%E3%81%95%E3%81%8B%E3%81%AEvim%E5%9B%9E%E5%B8%B0-cli-tui%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%B8/id1894147982?i=1000783159716"
+  }
+}

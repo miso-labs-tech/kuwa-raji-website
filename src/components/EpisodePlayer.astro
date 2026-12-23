@@ -1,0 +1,125 @@
+---
+/**
+ * 本編のプレーヤー。YouTube がある回は YouTube の埋め込み、無い回はブラウザ標準の音声プレーヤーを出す。
+ * ページ内の a[data-t]（文字起こしの時刻）を押すと、その位置から再生する。
+ */
+interface Props {
+  audioUrl: string;
+  title: string;
+  youtubeId?: string | null;
+  /** YouTube の時刻 − 公開音声の時刻（秒）。冒頭の長さが違う回だけ 0 以外になる */
+  youtubeOffset?: number;
+}
+const { audioUrl, title, youtubeId, youtubeOffset = 0 } = Astro.props;
+---
+<div id="player" class="flex flex-col gap-3">
+  {youtubeId ? (
+    <iframe
+      id="episode-youtube"
+      class="w-full aspect-video rounded-lg bg-black"
+      src={`https://www.youtube-nocookie.com/embed/${youtubeId}?enablejsapi=1&playsinline=1&rel=0`}
+      title={title}
+      data-youtube-id={youtubeId}
+      data-offset={youtubeOffset}
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  ) : (
+    <audio id="episode-audio" class="w-full" controls preload="metadata" src={audioUrl}></audio>
+  )}
+  <slot />
+</div>
+
+<script>
+  /** 時刻はすべて公開音声の先頭からの秒。play=false なら頭出しだけする */
+  type Seek = (t: number, play: boolean) => void;
+
+  // 文字起こしの「再生中の段落」の強調に使う
+  const notify = (t: number) => document.dispatchEvent(new CustomEvent("episode:time", { detail: t }));
+
+  function setupAudio(audio: HTMLAudioElement): Seek {
+    audio.addEventListener("timeupdate", () => notify(audio.currentTime));
+    return (t, play) => {
+      const go = () => {
+        audio.currentTime = t;
+        if (play) audio.play().catch(() => {});
+      };
+      if (audio.readyState >= 1) go();
+      else audio.addEventListener("loadedmetadata", go, { once: true });
+    };
+  }
+
+  /** YouTube IFrame Player API のうち、使うものだけ */
+  interface YTPlayer {
+    seekTo(seconds: number, allowSeekAhead: boolean): void;
+    playVideo(): void;
+    cueVideoById(options: { videoId: string; startSeconds: number }): void;
+    getCurrentTime(): number;
+  }
+  interface YTApi {
+    Player: new (
+      el: HTMLElement,
+      options: { events: { onReady: () => void; onStateChange: (e: { data: number }) => void } },
+    ) => YTPlayer;
+  }
+
+  function setupYouTube(iframe: HTMLIFrameElement): Seek {
+    const offset = Number(iframe.dataset.offset) || 0;
+    const PLAYING = 1;
+    let player: YTPlayer | undefined;
+    let ready = false;
+    let pending: [number, boolean] | undefined;
+    let timer: number | undefined;
+
+    const seek: Seek = (t, play) => {
+      // API の準備ができる前に押されたら、最後の 1 回だけを準備後に実行する
+      if (!player || !ready) {
+        pending = [t, play];
+        return;
+      }
+      if (play) {
+        player.seekTo(t + offset, true);
+        player.playVideo();
+      } else {
+        player.cueVideoById({ videoId: iframe.dataset.youtubeId!, startSeconds: t + offset });
+      }
+    };
+
+    const w = window as unknown as { YT?: YTApi; onYouTubeIframeAPIReady?: () => void };
+    w.onYouTubeIframeAPIReady = () => {
+      player = new w.YT!.Player(iframe, {
+        events: {
+          onReady: () => {
+            ready = true;
+            if (pending) seek(...pending);
+          },
+          onStateChange: ({ data }) => {
+            clearInterval(timer);
+            if (data === PLAYING) timer = window.setInterval(() => notify(player!.getCurrentTime() - offset), 250);
+          },
+        },
+      });
+    };
+    const api = document.createElement("script");
+    api.src = "https://www.youtube.com/iframe_api";
+    document.head.append(api);
+    return seek;
+  }
+
+  const youtube = document.getElementById("episode-youtube") as HTMLIFrameElement | null;
+  const seek = youtube ? setupYouTube(youtube) : setupAudio(document.getElementById("episode-audio") as HTMLAudioElement);
+
+  // 文字起こしの時刻を押すと、その位置から再生する（?t= でも共有できる）
+  document.addEventListener("click", (e) => {
+    const a = (e.target as Element | null)?.closest<HTMLAnchorElement>("a[data-t]");
+    if (!a) return;
+    e.preventDefault();
+    const t = Number(a.dataset.t);
+    history.replaceState(null, "", `?t=${Math.floor(t)}`);
+    seek(t, true);
+  });
+
+  const initial = Number(new URLSearchParams(location.search).get("t"));
+  if (Number.isFinite(initial) && initial > 0) seek(initial, false);
+</script>

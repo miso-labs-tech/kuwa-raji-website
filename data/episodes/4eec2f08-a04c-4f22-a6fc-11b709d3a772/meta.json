@@ -1,0 +1,14 @@
+{
+  "guid": "4eec2f08-a04c-4f22-a6fc-11b709d3a772",
+  "number": 26,
+  "title": "#26 E2Eテストに全振りするな——AI時代こそ\"テスト戦略\"は人間の仕事",
+  "description": "<p>「AIがコードを書くなら、テストはE2Eテストに全部寄せればいいのでは？」──Xで話題になったE2Eテスト全振り論に、kuniwak が真っ向から反論します。E2Eテストは単体テストの&quot;上位互換&quot;なのに、なぜ全部をE2Eにしてはいけないのか。テスト戦略とは何かを、AI時代の視点から掘り下げる回です。</p><p><br></p><p>E2Eテスト（エンドツーエンドテスト）が見つけられるバグ・見つけられないバグ、保守コストと実行コストが「100倍〜1000倍」になる理由、単体テストと組み合わせると同じコストでより多くのバグが見つかる仕組みを、FizzBuzzの例で噛み砕きます。へんてこ が個人開発で書かせたE2Eテストが25分かかっている実体験も交えつつ、AIにテストを後から書かせると何が起きるのか、テストオラクルを誰が握るべきかまで話が広がります。</p><p><br></p><p>▼チャプター</p><p>00:00 オープニング</p><p>01:32 E2Eテストのコストと課題</p><p>15:26 E2Eテストシナリオの選定基準</p><p>19:13 AI時代におけるE2Eテスト</p><p>34:13 セキュリティ観点から考えるテスト戦略</p><p>37:27 エンディング</p><p><br></p><p>▼この回で話していること</p><p>・E2Eテストとは？ 単体テスト・結合テストとの違いと「結合バグ」</p><p>・E2Eテストの保守コストと実行コストが高すぎる理由</p><p>・テストケースは結合するほど組み合わせ爆発する</p><p>・E2Eテストのシナリオはどう選ぶ？ ユーザー価値と収益導線のハッピーパス</p><p>・AIにE2Eテストを書かせると「実装の追認」になる問題</p><p>・テストファーストでE2Eテストを先に書くのはアリか</p><p>・テストオラクルを実装にしてはいけない理由</p><p>・形式手法・オブザーバビリティも含めたテスト戦略は人間の仕事</p><p><br></p><p>▼こんな人におすすめ</p><p>・AIコーディングでE2Eテストに頼りきりになっている人</p><p>・テストピラミッドやテスト戦略の考え方を整理したいエンジニア</p><p>・CIのテストが遅くて開発が止まりがちなチーム</p><p><br></p><p>▼関連リンク</p><p>・くわラジ 公式サイト: https://kuwa-raji.henteko07.com/</p><p>・くわラジ Spotify: https://open.spotify.com/show/6uUjalUT94ugSgtLI5WF6a</p><p>・くわラジ Apple Podcasts: https://podcasts.apple.com/jp/podcast/id1894147982</p><p>・Playwright: https://playwright.dev/</p><p>・Selenium WebDriver: https://www.selenium.dev/documentation/webdriver/</p><p>・Test oracle（Wikipedia）: https://en.wikipedia.org/wiki/Test_oracle</p><p>・djbdns: https://cr.yp.to/djbdns.html</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアの kuniwak に一般エンジニアの へんてこ が「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。感想は X でハッシュタグ #くわラジ をつけてつぶやいてください。</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/sn1MDn-TuLI</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-10-30T08:29:48.000Z",
+  "duration": "00:39:14",
+  "durationSec": 2354,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/128407828/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435403337-44100-2-4bc5fa4e65c73.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/26-E2EAI-e3rd6qk",
+    "apple": "https://podcasts.apple.com/us/podcast/26-e2e%E3%83%86%E3%82%B9%E3%83%88%E3%81%AB%E5%85%A8%E6%8C%AF%E3%82%8A%E3%81%99%E3%82%8B%E3%81%AA-ai%E6%99%82%E4%BB%A3%E3%81%93%E3%81%9D-%E3%83%86%E3%82%B9%E3%83%88%E6%88%A6%E7%95%A5-%E3%81%AF%E4%BA%BA%E9%96%93%E3%81%AE%E4%BB%95%E4%BA%8B/id1894147982?i=1000798859144"
+  }
+}

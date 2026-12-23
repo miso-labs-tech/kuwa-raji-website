@@ -1,0 +1,14 @@
+{
+  "guid": "548fb0d2-fdfb-4219-9ec7-c2c6e92586cf",
+  "number": 27,
+  "title": "#27 形式手法ってなに？——\"数学で仕様を書く\"ただの道具の話",
+  "description": "<p>形式手法（フォーマルメソッド）とは何か？ 日本語で書いた仕様書はなぜ「顧客が本当に欲しかったもの」とズレるのか——数学を土台に仕様を書き、解釈のブレをなくすという形式手法の考え方を、入門としてざっくり解説する回です。</p><p><br></p><p>「形式手法がまったく分かってない」と言うへんてこに、kuniwak が動物園や三角形の面積のたとえで、形式言語・数学基礎論・定理証明支援系とのつながりを噛み砕いていきます。後半は、AI に TLA+ や Lean で後から検証させる「バイブ形式手法」の落とし穴を取り上げます。テストとの違いである「有限の壁」や、&quot;何が保証されていて何が保証されていないか&quot; を人間が把握すべき理由も話しています。数学が苦手でも「道具として使えればいい」と思える、形式手法シリーズの第1回です。</p><p><br></p><p>▼チャプター</p><p>00:00 オープニング</p><p>00:12 形式手法の定義と「形式」の意味</p><p>08:08 数学基礎論と論理的検証</p><p>14:25 形式手法における理学と工学の側面</p><p>19:06 バイブ形式手法の注意点</p><p>30:18 実装先行の課題と設計段階での活用</p><p>33:33 エンディング</p><p><br></p><p>▼この回で話していること</p><p>・形式手法とは？「形式」の意味と、数学で仕様を書く理由</p><p>・自然言語の仕様書（PRD など）が曖昧になる問題</p><p>・プログラミング言語も形式言語の仲間という話</p><p>・数学基礎論・数理論理学と、ヒルベルトによる数学の形式化</p><p>・四色定理や Lean など、定理証明支援系による証明の現在地</p><p>・AI に TLA+ / Lean で検証させる「バイブ形式手法」の注意点</p><p>・テストと形式手法の違い——「有限の壁」と使い分け</p><p>・テスト容易な設計と同じく、証明しやすい設計は最初から</p><p><br></p><p>▼こんな人におすすめ</p><p>・形式手法・形式検証に興味はあるけど、何から知ればいいか分からないエンジニア</p><p>・AI に検証やテストを書かせていて、「本当に保証できているのか」が気になる人</p><p>・数学が苦手で形式手法を敬遠していた人</p><p><br></p><p>▼関連リンク</p><p>・くわラジ 公式サイト: https://kuwa-raji.henteko07.com/</p><p>・くわラジ Spotify: https://open.spotify.com/show/6uUjalUT94ugSgtLI5WF6a</p><p>・くわラジ Apple Podcasts: https://podcasts.apple.com/jp/podcast/id1894147982</p><p>・Lean（定理証明支援系 / プログラミング言語）: https://lean-lang.org/</p><p>・The TLA+ Home Page（Leslie Lamport）: https://lamport.org/tla/tla.html</p><p>・形式手法（Wikipedia）: https://ja.wikipedia.org/wiki/形式手法</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアの kuniwak に一般エンジニアの へんてこ が「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。感想は X でハッシュタグ #くわラジ をつけてつぶやいてください。</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/lnR1JfJmX1k</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-11-05T15:00:00.000Z",
+  "duration": "00:35:02",
+  "durationSec": 2102,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/128838260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F435950953-44100-2-a45bd2cd27711.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/27-e3rqb5k",
+    "apple": "https://podcasts.apple.com/us/podcast/27-%E5%BD%A2%E5%BC%8F%E6%89%8B%E6%B3%95%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%AB-%E6%95%B0%E5%AD%A6%E3%81%A7%E4%BB%95%E6%A7%98%E3%82%92%E6%9B%B8%E3%81%8F-%E3%81%9F%E3%81%A0%E3%81%AE%E9%81%93%E5%85%B7%E3%81%AE%E8%A9%B1/id1894147982?i=1000800057408"
+  }
+}

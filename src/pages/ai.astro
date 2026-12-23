@@ -1,0 +1,100 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import config from "../../site.config.json";
+
+const base = config.site.url;
+const mcpUrl = `${base}/mcp`;
+
+const tools = [
+  { name: "search_transcripts", desc: "全エピソードの文字起こしをキーワードで検索。回・時刻・本文と、その時刻から再生できる URL を返します" },
+  { name: "list_episodes", desc: "エピソードの一覧" },
+  { name: "get_episode", desc: "1 回分の情報と概要欄（話題・関連リンク）" },
+  { name: "get_transcript", desc: "1 回分の文字起こし。時刻の範囲を指定して、見つけた箇所の前後を読めます" },
+];
+
+const examples = [
+  "くわラジで Property-Based Testing について話していたところを、時刻付きで教えて",
+  "くわラジで形式手法の話が出た回をまとめて",
+  "くわラジの #19 で話していたデバッグの考え方を要約して",
+];
+---
+<Base title={`AI エージェントから使う（MCP） | ${config.site.name}`} description={`${config.site.name}の全エピソードの文字起こしを、AI エージェントから MCP で検索できます。`}>
+  <div class="fade-in-up flex flex-col gap-10">
+    <header class="flex flex-col gap-3">
+      <p class="inline-flex items-center gap-1.5 font-mono text-xs text-accent-dim tracking-wider"><Icon name="sparkles" class="w-4 h-4" />MCP</p>
+      <h1 class="text-2xl sm:text-3xl font-bold leading-snug text-text-primary">AI エージェントから使う</h1>
+      <p class="text-sm sm:text-base text-text-secondary leading-relaxed">
+        {config.site.name}の全エピソードの文字起こしを、Claude などの AI エージェントから検索できます。
+        「あの話はどの回だったか」を探したり、話していた内容をまとめてもらったりできます。
+        リモート MCP サーバーなので、URL を登録するだけで使えます（認証なし・無料・読み取り専用）。
+      </p>
+    </header>
+
+    <section aria-labelledby="url-heading" class="flex flex-col gap-3">
+      <h2 id="url-heading" class="section-heading !mb-0">MCP サーバーの URL</h2>
+      <div class="flex items-stretch gap-2">
+        <code class="flex-1 min-w-0 rounded-lg border border-border-subtle bg-surface-raised px-4 py-3 font-mono text-sm text-text-primary break-all">{mcpUrl}</code>
+        <button type="button" class="copy-btn platform-btn platform-btn-apple" data-copy={mcpUrl}>
+          <Icon name="copy" /><span>コピー</span>
+        </button>
+      </div>
+      <p class="text-sm text-text-secondary">
+        使っている AI エージェントの MCP（コネクター）の設定に、この URL を登録してください。認証はいりません。
+      </p>
+    </section>
+
+    <section aria-labelledby="examples-heading">
+      <h2 id="examples-heading" class="section-heading">聞いてみる例</h2>
+      <ul class="flex flex-col gap-2">
+        {examples.map((e) => (
+          <li class="rounded-lg border border-border-subtle bg-surface-raised px-4 py-3 text-sm text-text-primary">{e}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="tools-heading">
+      <h2 id="tools-heading" class="section-heading">使えるツール</h2>
+      <dl class="flex flex-col gap-3">
+        {tools.map((t) => (
+          <div>
+            <dt class="font-mono text-sm text-accent-dim">{t.name}</dt>
+            <dd class="text-sm text-text-secondary">{t.desc}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section aria-labelledby="other-heading">
+      <h2 id="other-heading" class="section-heading">MCP 以外の使い方</h2>
+      <div class="rich-text text-sm text-text-secondary"><ul>
+        <li><a class="text-accent-dim hover:underline" href="/llms.txt">/llms.txt</a>: 番組の説明と全エピソードの一覧（各回の文字起こしの Markdown へのリンク付き）</li>
+        <li><a class="text-accent-dim hover:underline" href="/api/search?q=Vim">/api/search?q=検索語</a>: 検索 API（JSON。episode=回番号、limit、offset）</li>
+        <li><a class="text-accent-dim hover:underline" href="/api/episodes">/api/episodes</a>: エピソードの一覧（JSON）</li>
+      </ul></div>
+    </section>
+
+    <p class="text-xs text-text-tertiary leading-relaxed">
+      文字起こしは自動のため、誤りを含みます。誤りの修正は
+      <a href={config.repository} target="_blank" rel="noopener noreferrer" class="text-accent-dim hover:underline">GitHub</a>
+      から歓迎しています。サーバーのコードもここで公開しています。
+    </p>
+  </div>
+</Base>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>(".copy-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const label = btn.querySelector("span");
+      if (!label) return;
+      const original = label.textContent;
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copy ?? "");
+        label.textContent = "コピーしました";
+      } catch {
+        label.textContent = "コピーできませんでした";
+      }
+      setTimeout(() => (label.textContent = original), 1500);
+    });
+  });
+</script>

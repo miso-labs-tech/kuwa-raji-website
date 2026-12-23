@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f2f5f3;
+  --color-surface-raised: #ffffff;
+  --color-surface-hover: #e8ede9;
+  --color-border-subtle: #d8e0dc;
+  --color-border-accent: #0fbf3e;
+  --color-accent: #0fbf3e;
+  --color-accent-dim: #08872b;
+  --color-text-primary: #0a1f14;
+  --color-text-secondary: #4a6054;
+  --color-text-tertiary: #8ca89a;
+  --font-display: "Noto Sans JP", sans-serif;
+  --font-body: "Noto Sans JP", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+:root {
+  --accent-rgb: 15, 191, 62;
+  --text-primary-rgb: 10, 31, 20;
+}
+
+@layer base {
+  /* Tailwind v4 の preflight はボタンのカーソルを既定（矢印）にするので、押せるものは指にする */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .dot-grid {
+    background-image: radial-gradient(circle, var(--color-border-subtle) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .glow-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+    opacity: 0.5;
+  }
+
+  .episode-card {
+    background: var(--color-surface-raised);
+    border: 1px solid var(--color-border-subtle);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .episode-card:hover {
+    background: var(--color-surface-raised);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow:
+      0 8px 24px rgba(var(--text-primary-rgb), 0.08),
+      0 0 0 1px rgba(var(--accent-rgb), 0.18);
+  }
+
+  .section-heading {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 0.75rem;
+  }
+
+  /* 文字起こしのような長い枠は、ホバーで浮かせない */
+  .episode-card-static:hover {
+    transform: none;
+    border-color: var(--color-border-subtle);
+    box-shadow: none;
+  }
+
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 9999px;
+    border: 1px solid var(--color-border-subtle);
+    color: var(--color-text-secondary);
+    transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+  }
+  .icon-btn:hover {
+    color: var(--color-text-primary);
+    border-color: var(--color-border-accent);
+  }
+
+  .platform-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    text-decoration: none;
+  }
+
+  .platform-btn svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  .platform-btn-apple,
+  .platform-btn-rss {
+    background: rgba(var(--text-primary-rgb), 0.06);
+    color: var(--color-text-primary);
+    border: 1px solid rgba(var(--text-primary-rgb), 0.2);
+  }
+  .platform-btn-apple:hover,
+  .platform-btn-rss:hover {
+    background: rgba(var(--text-primary-rgb), 0.12);
+    border-color: rgba(var(--text-primary-rgb), 0.4);
+  }
+  .platform-btn-rss {
+    cursor: pointer;
+  }
+  .platform-btn-rss.is-copied {
+    background: rgba(var(--accent-rgb), 0.1);
+    border-color: rgba(var(--accent-rgb), 0.35);
+    color: var(--color-accent);
+  }
+
+  /* AI エージェントから使う（MCP）への案内 */
+  .platform-btn-ai {
+    background: var(--color-text-primary);
+    color: var(--color-surface);
+    border: 1px solid var(--color-text-primary);
+  }
+  .platform-btn-ai:hover {
+    opacity: 0.85;
+  }
+
+  .platform-btn-spotify {
+    background: rgba(var(--accent-rgb), 0.08);
+    color: var(--color-accent-dim);
+    border: 1px solid rgba(var(--accent-rgb), 0.25);
+  }
+  .platform-btn-spotify:hover {
+    background: rgba(var(--accent-rgb), 0.15);
+    border-color: rgba(var(--accent-rgb), 0.45);
+  }
+
+  .platform-btn-letter {
+    background: var(--color-accent);
+    color: #fff;
+    border: 1px solid var(--color-accent);
+  }
+  .platform-btn-letter:hover {
+    background: var(--color-accent-dim);
+    border-color: var(--color-accent-dim);
+  }
+
+  .hero-artwork {
+    box-shadow:
+      0 0 60px rgba(var(--accent-rgb), 0.18),
+      0 20px 48px rgba(var(--text-primary-rgb), 0.12);
+  }
+
+  /* backwards: 終わった後に transform を残さない（残すと中の position: fixed が画面基準でなくなる） */
+  .fade-in {
+    animation: fadeIn 0.6s ease-out backwards;
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out backwards;
+  }
+
+  .rich-text > :first-child {
+    margin-top: 0;
+  }
+  .rich-text > :last-child {
+    margin-bottom: 0;
+  }
+  .rich-text p {
+    margin: 0.75em 0;
+  }
+  .rich-text ul {
+    list-style: disc;
+    padding-left: 1.4em;
+    margin: 0.75em 0;
+  }
+  .rich-text li {
+    margin: 0.25em 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .fade-in-up {
+    animation: none;
+  }
+  .episode-card:hover {
+    transform: none;
+  }
+}
