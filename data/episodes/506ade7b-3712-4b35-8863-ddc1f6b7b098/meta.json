@@ -1,0 +1,14 @@
+{
+  "guid": "506ade7b-3712-4b35-8863-ddc1f6b7b098",
+  "number": 33,
+  "title": "#33 バグは\"予報\"できる——バグチケットと修正PRで危険ファイルを特定",
+  "description": "<p>「バグ予報」とは、バグチケットと修正差分を紐づけて「このファイルをいじるとバグりやすい」「このテストケースならバグを見つけられそう」を予測する仕組みです。kuniwak らが JaSST&#39;22 Tokyo で発表し、論文特別賞を受けた取り組みをもとに、バグ予報はどう動くのか、そして本当に狙っていたテストケース削減はなぜ難しいのかを掘り下げます。</p><p><br></p><p>第1段階は危険ファイルの特定、第2段階はテストケースとコードの紐づけ。機械学習で推論しようとしたときにぶつかった教師データの量と質の壁を、へんてこが質問しながら噛み砕いていきます。話はやがて品質問題とプロジェクトマネジメントへ。後半では、Mutation Testing でバグを意図的に作って学習データにするアイデアや、AI/MCP で Jira に変更理由を自動で残す工夫も紹介します。最後には、バグ予報の特許出願の意外な結末も話しています。</p><p><br></p><p>▼チャプター</p><p>00:00 オープニング</p><p>01:11 バグ予報の概要と第1段階（危険ファイルの特定）</p><p>03:51 第2段階：テストケース削減への挑戦</p><p>06:58 機械学習での推論とデータの課題</p><p>15:45 品質問題とプロジェクトマネジメント</p><p>25:45 Mutation TestingとAI/MCPによる自動化</p><p>37:48 バグ予報の特許出願</p><p>39:37 エンディング</p><p><br></p><p>▼この回で話していること</p><p>・バグ予報とは？バグチケットと修正PRから危険ファイルを特定する仕組み</p><p>・テストケース削減はなぜ難しい？テストケースとコードの紐づけ問題</p><p>・機械学習で推論するときの教師データの量と質の課題</p><p>・ゲーム開発のマスターデータの不具合と、品質を上げるプロジェクトマネジメント</p><p>・Mutation Testingとは？バグ予報の学習データに活かすアイデア</p><p>・AI/MCPでJiraチケットに変更理由を自動で残す方法</p><p>・バグ予報の特許出願のその後</p><p><br></p><p>▼こんな人におすすめ</p><p>・テストケースの削減やリスクベースドテストに悩むQA・テストエンジニア</p><p>・バグチケットや開発データを品質改善に活かしたいエンジニア・PM</p><p>・AI時代のJira運用やMCPの活用に興味がある人</p><p><br></p><p>▼関連リンク</p><p>- くわラジ 公式サイト: https://kuwa-raji.henteko07.com/</p><p>- くわラジ Spotify: https://open.spotify.com/show/6uUjalUT94ugSgtLI5WF6a</p><p>- くわラジ Apple Podcasts: https://podcasts.apple.com/jp/podcast/id1894147982</p><p>- JaSST&#39;22 Tokyo 公式ページ: https://www.jasst.jp/symposium/jasst22tokyo.html</p><p>- JaSST&#39;22 Tokyo 発表資料「バグチケットの機械学習から見抜く検証コスト削減ポイントとソースコードの改善ポイント」(PDF): https://www.jasst.jp/symposium/jasst22tokyo/pdf/A3-2.pdf</p><p>- Atlassian 公式リモート MCP サーバー: https://github.com/atlassian/atlassian-mcp-server</p><p><br></p><p>くわラジ（もっと詳しく教えてくださいラジオ）は、スーパーエンジニアの kuniwak に一般エンジニアの へんてこ が「もっと詳しく教えてください」と質問しながら技術を深掘りする、ゆるくてディープな技術雑談番組です。感想は X でハッシュタグ #くわラジ をつけてつぶやいてください。</p><p><br></p><p>#くわラジ #バグ予報 #ソフトウェアテスト #テストケース削減 #機械学習 #MutationTesting #MCP #JaSST</p><p><br></p><p>─────────────</p><p>YouTube: https://youtu.be/7k5vKsRt_Qw</p><p>Web: https://kuwa-raji.henteko07.com/</p><p>X: https://x.com/kuwa_raji</p>",
+  "pubDate": "2026-12-24T15:00:00.000Z",
+  "duration": "00:41:07",
+  "durationSec": 2467,
+  "audioUrl": "https://anchor.fm/s/111930f64/podcast/play/132108859/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440380262-44100-2-0540095c19f3e.mp3",
+  "links": {
+    "spotify": "https://podcasters.spotify.com/pod/show/kuwa-raji/episodes/33-PR-e3uu53r",
+    "apple": "https://podcasts.apple.com/us/podcast/33-%E3%83%90%E3%82%B0%E3%81%AF-%E4%BA%88%E5%A0%B1-%E3%81%A7%E3%81%8D%E3%82%8B-%E3%83%90%E3%82%B0%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%81%A8%E4%BF%AE%E6%AD%A3pr%E3%81%A7%E5%8D%B1%E9%99%BA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E7%89%B9%E5%AE%9A/id1894147982?i=1000809255190"
+  }
+}
